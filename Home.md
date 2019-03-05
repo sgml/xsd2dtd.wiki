@@ -1,0 +1,1 @@
+https://help.adobe.com/en_US/framemaker/pdfs/Structure_Dev_Guide.pdf
